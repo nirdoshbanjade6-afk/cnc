@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f7fa;
+    color: #333;
+}
+
+
+nav {
+    background: linear-gradient(90deg, #2c7a7b, #38b2ac);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pagalho {
+    padding: 90px 20px;
+    text-align: center;
+    background: #38b2ac;
+    color: white;
+}
+
+.pagalho h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.pagal-button {
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: white;
+    color: #2c7a7b;
+    text-decoration: none;
+    border-radius: 25px;
+    margin: 10px;
+    font-weight: bold;
+}
+
+
+
+.page, .features {
+    padding: 60px 40px;
+}
+
+.features h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.featurecards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.feature, .food-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    padding: 10px;
+    margin-bottom: 50px;
+    display: inline-flex;
+    margin-right: 30px; 
+}
+
+
+.food-form {
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.food-form label {
+    margin-top: 15px;
+    display: block;
+    font-weight: bold;
+}
+
+.food-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.food-form button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #38b2ac;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+
+.list {
+    margin-top: 20px;
+    padding-left: 20px;
+
+}
+
+.text{
+    padding-bottom: 50px;
+}
+
+
+footer {
+    background: #2c7a7b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+.food-list {
+    display: flex;
+    flex-wrap: wrap;        /* allow multiple rows */
+    justify-content: center; /* center all cards on page */
+}

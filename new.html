@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CivicCare</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SITE LOADER (shows on initial page load) -->
+<div id="site-loader" role="status" aria-live="polite" aria-hidden="false">
+  <div class="loader-content" tabindex="-1">
+    <img src="svg/main-logo.jpg" alt="CivicCare" class="loader-logo" width="56" height="64">
+    <div class="spinner" aria-hidden="true"></div>
+    <p class="loader-text">Loading CivicCare…</p>
+  </div>
+</div>
+<noscript><style>#site-loader{display:none !important}</style></noscript>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo"> 
+   <img src="svg/main-logo.jpg" alt="CivicCare Logo" width="30 px" height="38px"> 
+   <p class="link">CivicCare</p>
+</div>
+  <nav>
+    <a href="#features" class="ali1">Features</a>
+    <a href="#how" class="ali1">How It Works</a>
+    <a href="#report" class="btn1">Report Issue</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p style="font-size: 75px; color: black; ">Making Your City <br>Better, Together</p>
+    <p style="font-size: 20px;  margin-top: 20px; margin-bottom: 30px; color: gray; line-height: 1.5; max-width: 400px; ">
+      Report public issues like road damage, garbage collection, and water problems.
+      Help authorities respond faster and make your community a better place to live.
+    </p>
+    <a href="#report" class="btn2">Get Started</a>
+    <button class="btn3">Learn More</button>
+  </div>
+
+<div class="hero-cards">
+
+  <div class="issue-card">
+    <div class="icon road">
+      <img src="svg/road.jpg" alt="Road">
+    </div>
+    <div class="issue-content">
+      <h3>Road Damage</h3>
+      <p>Report potholes, broken sidewalks, and road hazards</p>
+    </div>
+  </div>
+
+  <div class="issue-card">
+    <div class="icon garbage">
+      <img src="svg/garbage.jpg" alt="Garbage">
+    </div>
+    <div class="issue-content">
+      <h3>Garbage Collection</h3>
+      <p>Report issues with garbage collection and disposal</p>
+    </div>
+  </div>
+
+  <div class="issue-card">
+    <div class="icon water">
+      <img src="svg/water.jpg" alt="Water">
+    </div>
+    <div class="issue-content">
+      <h3>Water Issues</h3>
+      <p>Report leaks, flooding, and water quality concerns</p>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+<section class="stats">
+  <div>
+    <h2>24k+</h2>
+    <p>Issues Reported</p>
+  </div>
+  <div>
+    <h2>18k+</h2>
+    <p>Issues Resolved</p>
+  </div>
+  <div>
+    <h2>75%</h2>
+    <p>Resolution Rate</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <h2>Powerful Features for Better Communities</h2>
+  <p>Everything you need to report issues and track their resolution</p>
+
+    <div class="feature-grid">
+    <div class="feature">📸 Photo Upload</div>
+    <div class="feature">📍 Location Tracking</div>
+    <div class="feature">🔔 Real-time Alerts</div>
+    <div class="feature">✅ Status Updates</div>
+    <div class="feature">👥 Community Impact</div>
+    <div class="feature">⚡ Quick Response</div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <h2>How It Works</h2>
+  <p>Making a difference is just four simple steps away</p>
+
+  <div class="steps">
+    <div class="step">⬆ Upload Issue</div>
+    <div class="step">📨 Submit Report</div>
+    <div class="step">🛠 Authorities Review</div>
+    <div class="step">✔ Issue Resolved</div>
+  </div>
+</section>
+
+<!-- REPORT ISSUE FORM -->
+<section class="report-section" id="report">
+  <h2>Report a Public Issue</h2>
+
+  <div class="form-card">
+    <h3>Issue Category</h3>
+
+    <div class="category">
+      <button>Road Damage</button>
+      <button>Garbage</button>
+      <button>Water Issues</button>
+      <button>Street Lighting</button>
+      <button>Parks & Trees</button>
+    </div>
+    
+    <form action="submit_issue.php" method="POST" enctype="multipart/form-data">
+
+  <input type="hidden" name="category" id="category">
+
+  <input type="text" name="address" placeholder="Enter street address" required>
+
+  <textarea name="description" placeholder="Describe the issue..." required></textarea>
+
+  <input type="file" name="image">
+
+  <button class="btn primary submit-btn">Submit Report</button>
+   </form>
+</section>
+
+<!-- DASHBOARD -->
+<section class="dashboard">
+  <h2>Issue Tracking Dashboard</h2>
+  <p>Monitor reported issues and track their resolution</p>
+
+  <div class="stats-grid">
+    <div class="dash-card">
+      <h3>127</h3>
+      <p>Total Reports</p>
+    </div>
+    <div class="dash-card">
+      <h3>23</h3>
+      <p>Pending</p>
+    </div>
+    <div class="dash-card">
+      <h3>45</h3>
+      <p>In Progress</p>
+    </div>
+    <div class="dash-card">
+      <h3>59</h3>
+      <p>Resolved</p>
+    </div>
+  </div>
+
+  <div class="recent-reports">
+    <h3>Recent Reports</h3>
+
+    <div class="report-item">
+      <span>Large pothole on Main Street</span>
+      <span class="status progress">In Progress</span>
+    </div>
+
+    <div class="report-item">
+      <span>Water leak on sidewalk</span>
+      <span class="status pending">Pending</span>
+    </div>
+
+    <div class="report-item">
+      <span>Broken sidewalk near school</span>
+      <span class="status progress">In Progress</span>
+    </div>
+
+    <div class="report-item">
+      <span>Illegal dumping reported</span>
+      <span class="status pending">Pending</span>
+    </div>
+  </div>
+</section>
+
+<footer class="main-footer">
+  <div class="footer-container">
+    
+    <div class="footer-box">
+      <h3>CivicCare</h3>
+      <p>
+        Making cities better, one report at a time.
+        Report issues and help build a better community.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <a href="#">Features</a>
+      <a href="#">How It Works</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-box">
+      <h4>Legal</h4>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">
+    © 2025 CivicCare. All rights reserved.
+  </p>
+</footer>
+
+
+<script>
+  const buttons = document.querySelectorAll(".category button");
+
+  buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+          buttons.forEach(b => b.style.background = "white");
+          btn.style.background = "#dbeafe";
+      });
+  });
+
+  // Blur navbar on scroll
+  const navbar = document.querySelector('.navbar');
+  const SCROLL_THRESHOLD = 20; // px
+
+  function onScroll() {
+    if (!navbar) return;
+    if (window.scrollY > SCROLL_THRESHOLD) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  }
+
+  // Initialize state
+  onScroll();
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // --- Persistent underline on click (non-disappearing) ---
+  const navLinks = document.querySelectorAll('.navbar nav a[href^="#"]:not(.btn1)');
+
+  function clearActive() {
+    navLinks.forEach(l => {
+      l.classList.remove('active');
+      l.removeAttribute('aria-current');
+    });
+  }
+
+  function setActive(link) {
+    if (!link) return;
+    clearActive();
+    link.classList.add('active');
+    link.setAttribute('aria-current', 'page');
+  }
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      setActive(link);
+      // allow default behavior (scroll to section)
+    });
+
+    link.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        setActive(link);
+      }
+    });
+  });
+
+  // initialize from URL hash if present
+  if (location.hash) {
+    const initial = document.querySelector('.navbar nav a[href="'+location.hash+'"]');
+    if (initial) setActive(initial);
+  }
+
+  // --- Site loader: show on page load, hide after window load (with minimum duration) ---
+  (function() {
+    const loader = document.getElementById('site-loader');
+    const MIN_DURATION = 2000; // ms minimum visible time (2s)
+    const start = Date.now();
+
+    function hideLoader() {
+      const elapsed = Date.now() - start;
+      const wait = Math.max(0, MIN_DURATION - elapsed);
+      setTimeout(() => {
+        document.documentElement.classList.add('site-loaded');
+        if (loader) {
+          loader.setAttribute('aria-hidden','true');
+          setTimeout(() => {
+            if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+          }, 520); // allow CSS fade-out
+        }
+      }, wait);
+    }
+
+    if (document.readyState === 'complete') {
+      hideLoader();
+    } else {
+      window.addEventListener('load', hideLoader, { once: true, passive: true });
+      // fallback in case load never fires
+      setTimeout(() => {
+        if (!document.documentElement.classList.contains('site-loaded')) hideLoader();
+      }, 6000);
+    }
+  })();
+
+const categoryButtons = document.querySelectorAll(".category button");
+const categoryInput = document.getElementById("category");
+
+categoryButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    categoryButtons.forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    categoryInput.value = btn.innerText;
+  });
+});
+
+</script>
+</body>
+</html>
